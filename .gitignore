@@ -9,3 +9,7 @@ obj/
 /data/
 /分享给朋友/
 /local-archive/
+
+# 用户数据备份（含自己上传的图片资源），不入库
+/Bakdata/
+*.lnk
